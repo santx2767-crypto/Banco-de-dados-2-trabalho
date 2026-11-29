@@ -32,7 +32,7 @@ O modelo contempla entidades como clientes, fabricantes, modelos de aparelhos, p
 
 As informações sobre as tabelas, atributos, tipos de dados, chaves, restrições e índices estão documentadas na planilha:
 
-- [Dicionário de Dados](dicionario_dados/)
+- Dicionário de Dados — SeguroSmartphone (Excel) (https://github.com/user-attachments/files/35584448/Dicionario_Dados_SeguroSmartphone.xlsx)
 
 ## 🧰 Tecnologias Utilizadas
 
