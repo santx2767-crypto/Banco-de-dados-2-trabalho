@@ -23,11 +23,17 @@ O banco de dados foi desenvolvido no SQL Server e possui 12 tabelas principais, 
 
 O modelo contempla entidades como clientes, fabricantes, modelos de aparelhos, planos de seguro, coberturas, apólices, parcelas, assistências técnicas e sinistros.
 
+## 🗄️ Modelo Físico do Banco de Dados
+
+O banco de dados foi desenvolvido no SQL Server e possui 12 tabelas principais, organizadas para representar as operações de uma empresa de seguros para smartphones.
+
+O modelo contempla entidades como clientes, fabricantes, modelos de aparelhos, planos de seguro, coberturas, apólices, parcelas, assistências técnicas e sinistros.
+
 **Modelo físico:**
 
-![<img width="1100" height="829" alt="WhatsApp Image 2026-11-10 at 17 34 28" src="https://github.com/user-attachments/assets/39d34170-2166-4442-bbc2-477648194a61" />](modelo_fisico/Modelo_ER.png)
+![Modelo Físico do Banco de Dados](modelo_fisico/Modelo_ER.png)
 
-> Coloque a imagem do modelo físico na pasta `modelo_fisico`, utilizando o nome `Modelo_ER.jpeg`, ou ajuste o caminho acima conforme o nome real do arquivo.
+[Visualizar modelo físico no GitHub](https://github.com/santx2767-crypto/Banco-de-dados-2-trabalho/blob/main/modelo_fisico/Modelo_ER.png)
 
 ## 📚 Dicionário de Dados
 
