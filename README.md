@@ -31,10 +31,7 @@ O modelo contempla entidades como clientes, fabricantes, modelos de aparelhos, p
 
 **Modelo físico:**
 
-![Modelo Físico do Banco de Dados](modelo_fisico/Modelo_ER.png)
-
-[Visualizar modelo físico no GitHub](https://github.com/santx2767-crypto/Banco-de-dados-2-trabalho/blob/main/modelo_fisico/Modelo_ER.png)
-
+[Visualizar modelo físico no GitHub](https://github.com/santx2767-crypto/Banco-de-dados-2-trabalho/blob/main/seguro_smartphone/modelo_fisico/Modelo_ER.jpeg)
 ## 📚 Dicionário de Dados
 
 As informações sobre as tabelas, atributos, tipos de dados, chaves, restrições e índices estão documentadas na planilha:
