@@ -15,13 +15,7 @@ O sistema permite gerenciar clientes e acompanhar registros de sinistros relacio
 - [Nome do integrante 4]
 - [Nome do integrante 5]
 
-## 🗄️ Modelo Físico do Banco de Dados
 
-
-
-O banco de dados foi desenvolvido no SQL Server e possui 12 tabelas principais, organizadas para representar as operações de uma empresa de seguros para smartphones.
-
-O modelo contempla entidades como clientes, fabricantes, modelos de aparelhos, planos de seguro, coberturas, apólices, parcelas, assistências técnicas e sinistros.
 
 ## 🗄️ Modelo Físico do Banco de Dados
 
@@ -30,6 +24,8 @@ O banco de dados foi desenvolvido no SQL Server e possui 12 tabelas principais, 
 O modelo contempla entidades como clientes, fabricantes, modelos de aparelhos, planos de seguro, coberturas, apólices, parcelas, assistências técnicas e sinistros.
 
 **Modelo físico:**
+
+<img width="1100" height="829" alt="Modelo_ER" src="https://github.com/user-attachments/assets/034a7f2a-10fe-4c3e-89ae-ac75306f0d72" />
 
 [Visualizar modelo físico no GitHub](https://github.com/santx2767-crypto/Banco-de-dados-2-trabalho/blob/main/seguro_smartphone/modelo_fisico/Modelo_ER.jpeg)
 ## 📚 Dicionário de Dados
