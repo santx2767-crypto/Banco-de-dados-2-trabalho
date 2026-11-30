@@ -1,0 +1,9 @@
+site_name: Protec Mobile — Dicionário de Dados
+site_description: Documentação do Modelo Físico e Dicionário de Dados (SeguroSmartphone)
+theme:
+  name: material
+  language: pt-BR
+nav:
+  - Início: index.md
+  - Dicionário de Dados: dicionario_dados.md
+  - Índices do Modelo Físico: indices.md
