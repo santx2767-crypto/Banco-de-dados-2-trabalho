@@ -62,7 +62,7 @@ O projeto utiliza recursos do SQL Server para implementar regras de negócio e o
 
  ## 📊 Perguntas de Negócio (SQL Avançado)
 
-Consultas analíticas e operacionais desenvolvidas com CTEs, JOINs, Subconsultas, Funções de Janela, Stored Procedure e Função Escalar, disponíveis em [`seguro_smartphone/scripts/perguntas_negocio/01_perguntas_negocio.sql`](seguro_smartphone/scripts/perguntas_negocio/01_perguntas_negocio.sql):
+Consultas analíticas e operacionais desenvolvidas com CTEs, JOINs, Subconsultas, Funções de Janela, Stored Procedure e Função Escalar, disponíveis no script [`01_perguntas_negocio.sql`](seguro_smartphone/scripts/perguntas_negocio/01_perguntas_negocio.sql) e na [Documentação Online (MkDocs)](https://santx2767-crypto.github.io/Banco-de-dados-2-trabalho/perguntas_negocio/):
 
 1. **Rentabilidade e Sinistralidade Líquida por Plano** — *Jesli Damasio Martins*
 2. **Eficiência Operacional e SLA das Assistências Técnicas** — *João Victor Santa Catarina*
@@ -70,7 +70,6 @@ Consultas analíticas e operacionais desenvolvidas com CTEs, JOINs, Subconsultas
 4. **Abertura Automatizada de Sinistro e Liquidação Financeira** — *Kalyel Soares Ribeiro*
 5. **Exposição Financeira e Inadimplência em Apólices Ativas (Curva ABC)** — *Tiago Albuquerque Portella*
 6. **Simulação de Franquia e Exposição por Modelo de Smartphone** — *Tiago Albuquerque Portella*
-
 ## 📂 Estrutura do Projeto
 
 A organização do projeto contempla os seguintes diretórios:
