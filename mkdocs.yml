@@ -7,3 +7,8 @@ nav:
   - Início: index.md
   - Dicionário de Dados: dicionario_dados.md
   - Índices do Modelo Físico: indices.md
+nav:
+  - Início: index.md
+  - Dicionário de Dados: dicionario_dados.md
+  - Índices do Modelo Físico: indices.md
+  - Perguntas de Negócio: perguntas_negocio.md
