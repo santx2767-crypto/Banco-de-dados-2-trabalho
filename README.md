@@ -139,7 +139,7 @@ http://localhost:5173
 
 A documentação complementar do projeto será disponibilizada por meio do MkDocs.
 
-**Link da documentação:** [Adicionar URL pública do MkDocs]
+**Link da documentação:** [Acessar Dicionário de Dados no MkDocs](https://santx2767-crypto.github.io/Banco-de-dados-2-trabalho/)
 
 ## 📑 Referências Bibliográficas
 
