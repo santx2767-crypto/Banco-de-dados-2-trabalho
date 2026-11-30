@@ -8,12 +8,11 @@ O sistema permite gerenciar clientes e acompanhar registros de sinistros relacio
 
 ## 👨‍💻 Desenvolvedores
 
-- Jesli Damasio Martins
-
-- [Nome do integrante 2]
-- [Nome do integrante 3]
-- [Nome do integrante 4]
-- [Nome do integrante 5]
+- **Jesli Damasio Martins**
+- **João Victor Santa Catarina**
+- **José Victor Cordova Fernandes**
+- **Kalyel Soares Ribeiro**
+- **Tiago Albuquerque Portella**
 
 
 
@@ -60,6 +59,17 @@ O projeto utiliza recursos do SQL Server para implementar regras de negócio e o
 - **Procedure:** `sp_registrar_sinistro` — realiza o registro de um sinistro com validações de negócio.
 - **Trigger:** `trg_historico_sinistro` — registra automaticamente alterações de status dos sinistros no histórico.
 - **Índices:** utilizados para otimizar consultas e melhorar o desempenho das operações.
+
+ ## 📊 Perguntas de Negócio (SQL Avançado)
+
+Consultas analíticas e operacionais desenvolvidas com CTEs, JOINs, Subconsultas, Funções de Janela, Stored Procedure e Função Escalar, disponíveis em [`seguro_smartphone/scripts/perguntas_negocio/01_perguntas_negocio.sql`](seguro_smartphone/scripts/perguntas_negocio/01_perguntas_negocio.sql):
+
+1. **Rentabilidade e Sinistralidade Líquida por Plano** — *Jesli Damasio Martins*
+2. **Eficiência Operacional e SLA das Assistências Técnicas** — *João Victor Santa Catarina*
+3. **Análise de Risco de Fraude / Sinistro Precoce e Reincidência** — *José Victor Cordova Fernandes*
+4. **Abertura Automatizada de Sinistro e Liquidação Financeira** — *Kalyel Soares Ribeiro*
+5. **Exposição Financeira e Inadimplência em Apólices Ativas (Curva ABC)** — *Tiago Albuquerque Portella*
+6. **Simulação de Franquia e Exposição por Modelo de Smartphone** — *Tiago Albuquerque Portella*
 
 ## 📂 Estrutura do Projeto
 
