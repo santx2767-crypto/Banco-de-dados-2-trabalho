@@ -73,8 +73,6 @@ Consultas analíticas e operacionais desenvolvidas com CTEs, JOINs, Subconsultas
 
 A organização do projeto contempla os seguintes diretórios:
 
-A organização do projeto contempla os seguintes diretórios:
-
 - `seguro_smartphone/scripts/ddl/` — scripts de criação do banco, tabelas, índices e objetos.
 - `seguro_smartphone/scripts/dml/` — scripts de inserção e manipulação dos dados.
 - `seguro_smartphone/scripts/perguntas_negocio/` — consultas SQL avançadas respondendo às 6 perguntas de negócio (`06_perguntas_negocio.sql`).
