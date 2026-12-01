@@ -73,13 +73,16 @@ Consultas analíticas e operacionais desenvolvidas com CTEs, JOINs, Subconsultas
 
 A organização do projeto contempla os seguintes diretórios:
 
-- `scripts/ddl/` — scripts de criação do banco, tabelas, índices e objetos.
-- `scripts/dml/` — scripts de inserção e manipulação dos dados.
-- `modelo_fisico/` — diagrama do modelo físico do banco.
-- `dicionario_dados/` — documentação das tabelas e índices.
-- `docs/` — documentação do projeto.
-- `app/` — aplicação backend.
-- `frontend/` — aplicação frontend.
+A organização do projeto contempla os seguintes diretórios:
+
+- `seguro_smartphone/scripts/ddl/` — scripts de criação do banco, tabelas, índices e objetos.
+- `seguro_smartphone/scripts/dml/` — scripts de inserção e manipulação dos dados.
+- `seguro_smartphone/scripts/perguntas_negocio/` — consultas SQL avançadas respondendo às 6 perguntas de negócio (`06_perguntas_negocio.sql`).
+- `sql/` — consultas auxiliares e testes de verificação dos dados.
+- `dicionario_dados/` — documentação em Excel (`Dicionario_Dados_SeguroSmartphone.xlsx`) das tabelas e índices.
+- `docs/` — documentação estática em Markdown (`.md`) publicada via MkDocs (`index.md`, `dicionario_dados.md`, `indices.md` e `perguntas_negocio.md`).
+- `frontend/` — aplicação frontend do sistema.
+- `.github/workflows/` — automação de deploy contínuo do site MkDocs no GitHub Pages.
 
 ## 🚀 Como executar o projeto
 
